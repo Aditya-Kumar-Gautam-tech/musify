@@ -149,10 +149,6 @@ Feel free to fork this repository and submit issues or pull requests. If you'd l
 - **Enhancing UI**: Improve the user interface or add more features, like displaying song lyrics or artist biographies.
 - **Optimizing Performance**: Work on making the recommendation engine faster or more scalable for larger datasets.
 
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
 ## Acknowledgments
 
 - **Spotipy**: For providing an easy-to-use interface to the Spotify API.
